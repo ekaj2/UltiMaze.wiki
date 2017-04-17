@@ -1,4 +1,4 @@
-Note: this wiki is for the developers...if you need support you can contact us via the [Blender Market](https://blendermarket.com/products/ultimaze-pro).
+Note: this wiki is for the developers...if you need support you can contact us via the [Blender Market](https://blendermarket.com/products/ultimaze-pro). While you are free to use this product from GitHub, further development costs time and money. By purchasing the "official" version from the Blender Market, you help to support continued work on this add-on. 
 
 # **Maze Generator [Pro] Wiki** #
 
